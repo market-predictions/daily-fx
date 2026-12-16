@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-12-15T10:16:52Z",
+  "as_of_utc": "2026-12-16T17:03:11Z",
   "anchor_currency": "USD",
   "source": "Twelve Data API",
   "rate_limit_config": {
@@ -20,12 +20,12 @@
       "Technical_Score_0_4": 0.15,
       "Technical_Verdict": "strong negative",
       "Evidence": {
-        "latest_close": 1.07413,
-        "d1_ema20": 1.084282,
-        "d1_ema50": 1.096712,
-        "w1_ema13": 1.103816,
-        "w1_ema26": 1.120752,
-        "recent_d1_median_abs_pct_change": 0.001189,
+        "latest_close": 1.06731,
+        "d1_ema20": 1.08295,
+        "d1_ema50": 1.095683,
+        "w1_ema13": 1.102842,
+        "w1_ema26": 1.120246,
+        "recent_d1_median_abs_pct_change": 0.001671,
         "daily_bars_used": 260,
         "weekly_bars_built": 38
       }
@@ -42,11 +42,11 @@
       "Technical_Score_0_4": 0.15,
       "Technical_Verdict": "strong negative",
       "Evidence": {
-        "latest_close": 1.28422,
-        "d1_ema20": 1.298526,
-        "d1_ema50": 1.310594,
-        "w1_ema13": 1.314338,
-        "w1_ema26": 1.323798,
+        "latest_close": 1.27422,
+        "d1_ema20": 1.296297,
+        "d1_ema50": 1.309205,
+        "w1_ema13": 1.312909,
+        "w1_ema26": 1.323057,
         "recent_d1_median_abs_pct_change": 0.00098,
         "daily_bars_used": 260,
         "weekly_bars_built": 38
@@ -64,12 +64,12 @@
       "Technical_Score_0_4": 0.15,
       "Technical_Verdict": "strong negative",
       "Evidence": {
-        "latest_close": 0.64446,
-        "d1_ema20": 0.657216,
-        "d1_ema50": 0.669727,
-        "w1_ema13": 0.674953,
-        "w1_ema26": 0.686253,
-        "recent_d1_median_abs_pct_change": 0.001884,
+        "latest_close": 0.63849,
+        "d1_ema20": 0.655429,
+        "d1_ema50": 0.668501,
+        "w1_ema13": 0.674101,
+        "w1_ema26": 0.685811,
+        "recent_d1_median_abs_pct_change": 0.002014,
         "daily_bars_used": 260,
         "weekly_bars_built": 38
       }
@@ -86,12 +86,12 @@
       "Technical_Score_0_4": 0.15,
       "Technical_Verdict": "strong negative",
       "Evidence": {
-        "latest_close": 0.53491,
-        "d1_ema20": 0.540754,
-        "d1_ema50": 0.548243,
-        "w1_ema13": 0.552942,
-        "w1_ema26": 0.562348,
-        "recent_d1_median_abs_pct_change": 0.001811,
+        "latest_close": 0.53206,
+        "d1_ema20": 0.540082,
+        "d1_ema50": 0.547676,
+        "w1_ema13": 0.552535,
+        "w1_ema26": 0.562137,
+        "recent_d1_median_abs_pct_change": 0.002264,
         "daily_bars_used": 260,
         "weekly_bars_built": 38
       }
@@ -108,12 +108,12 @@
       "Technical_Score_0_4": 3.85,
       "Technical_Verdict": "strong positive",
       "Evidence": {
-        "latest_close": 161.90287,
-        "d1_ema20": 160.779908,
-        "d1_ema50": 159.801202,
-        "w1_ema13": 159.521458,
-        "w1_ema26": 159.186086,
-        "recent_d1_median_abs_pct_change": 0.000558,
+        "latest_close": 162.18345,
+        "d1_ema20": 160.90233,
+        "d1_ema50": 159.88971,
+        "w1_ema13": 159.56154,
+        "w1_ema26": 159.20687,
+        "recent_d1_median_abs_pct_change": 0.000724,
         "daily_bars_used": 260,
         "weekly_bars_built": 38
       }
@@ -130,11 +130,11 @@
       "Technical_Score_0_4": 3.85,
       "Technical_Verdict": "strong positive",
       "Evidence": {
-        "latest_close": 0.86804,
-        "d1_ema20": 0.854266,
-        "d1_ema50": 0.843384,
-        "w1_ema13": 0.839572,
-        "w1_ema26": 0.827383,
+        "latest_close": 0.87323,
+        "d1_ema20": 0.85601,
+        "d1_ema50": 0.844527,
+        "w1_ema13": 0.840313,
+        "w1_ema26": 0.827768,
         "recent_d1_median_abs_pct_change": 0.002406,
         "daily_bars_used": 260,
         "weekly_bars_built": 38
@@ -152,11 +152,11 @@
       "Technical_Score_0_4": 3.85,
       "Technical_Verdict": "strong positive",
       "Evidence": {
-        "latest_close": 1.44287,
-        "d1_ema20": 1.431943,
-        "d1_ema50": 1.424807,
-        "w1_ema13": 1.421809,
-        "w1_ema26": 1.41266,
+        "latest_close": 1.4479,
+        "d1_ema20": 1.433284,
+        "d1_ema50": 1.425634,
+        "w1_ema13": 1.422528,
+        "w1_ema26": 1.413032,
         "recent_d1_median_abs_pct_change": 0.001791,
         "daily_bars_used": 260,
         "weekly_bars_built": 38
@@ -168,18 +168,18 @@
       "W1_Bias": "bullish",
       "D1_Bias": "bullish",
       "Alignment": "aligned bullish",
-      "Pivot_Regime": "bearish",
-      "Pivot_Zone_Fit": "below pivot",
-      "Pivot_Conflict": true,
-      "Technical_Score_0_4": 3.25,
-      "Technical_Verdict": "positive",
+      "Pivot_Regime": "bullish",
+      "Pivot_Zone_Fit": "above pivot",
+      "Pivot_Conflict": false,
+      "Technical_Score_0_4": 3.85,
+      "Technical_Verdict": "strong positive",
       "Evidence": {
-        "latest_close": 19.79422,
-        "d1_ema20": 19.680754,
-        "d1_ema50": 19.251429,
-        "w1_ema13": 18.955109,
-        "w1_ema26": 18.426838,
-        "recent_d1_median_abs_pct_change": 0.002677,
+        "latest_close": 19.97925,
+        "d1_ema20": 19.717941,
+        "d1_ema50": 19.283798,
+        "w1_ema13": 18.981542,
+        "w1_ema26": 18.440544,
+        "recent_d1_median_abs_pct_change": 0.002818,
         "daily_bars_used": 260,
         "weekly_bars_built": 38
       }
@@ -196,11 +196,11 @@
       "Technical_Score_0_4": 3.85,
       "Technical_Verdict": "strong positive",
       "Evidence": {
-        "latest_close": 17.56256,
-        "d1_ema20": 17.428565,
-        "d1_ema50": 17.174881,
-        "w1_ema13": 17.033399,
-        "w1_ema26": 16.809656,
+        "latest_close": 17.75746,
+        "d1_ema20": 17.464355,
+        "d1_ema50": 17.199678,
+        "w1_ema13": 17.061242,
+        "w1_ema26": 16.824093,
         "recent_d1_median_abs_pct_change": 0.002563,
         "daily_bars_used": 260,
         "weekly_bars_built": 38
@@ -209,7 +209,7 @@
   ],
   "currencies": {
     "USD": {
-      "ta_score": 1.89,
+      "ta_score": 2.0,
       "ta_status": "strong positive",
       "primary_pair_evidence": [
         "EURUSD -> inverse of strong negative",
@@ -276,10 +276,10 @@
       "confirmation_flag": "confirming"
     },
     "MXN": {
-      "ta_score": -1.0,
-      "ta_status": "negative",
+      "ta_score": -2.0,
+      "ta_status": "strong negative",
       "primary_pair_evidence": [
-        "USDMXN -> inverse of positive"
+        "USDMXN -> inverse of strong positive"
       ],
       "confirmation_flag": "confirming"
     },
